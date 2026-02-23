@@ -18,7 +18,7 @@ const Home = () => {
           src="https://plausible.io/js/plausible.js"
         ></script>
       </Head>
-      <div className="bg-gray-50">
+      <div className="bg-gray-50 overflow-x-hidden">
         <div className="relative">
           <div className="absolute inset-y-0 w-full h-full" aria-hidden="true">
             <div className="relative h-full">
